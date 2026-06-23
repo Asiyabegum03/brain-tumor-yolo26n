@@ -1,0 +1,16 @@
+# Brain Tumor Detection
+
+This project uses YOLO (Ultralytics) to detect brain tumors.
+
+## Files
+- braintumour.ipynb
+- braintumor.ndjson
+- train8.pt
+
+## Run
+```python
+from ultralytics import YOLO
+
+model = YOLO("train8.pt")
+results = model("image.jpg")
+results.show()
